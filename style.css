@@ -1,0 +1,57 @@
+/* 🔹 Soft Blue Background */
+.stApp {
+    background-color: #f4f8fb;
+}
+
+/* 🔹 Main text */
+body {
+    color: #1f2d3d;
+}
+
+/* 🔹 Headings */
+h1, h2, h3 {
+    color: #0b3c5d;
+}
+
+/* 🔹 Input fields */
+input {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+/* 🔹 Labels */
+label {
+    color: #0b3c5d !important;
+    font-weight: 500;
+}
+
+/* 🔹 Buttons */
+.stButton>button {
+    background-color: #2a7de1;
+    color: white;
+    border-radius: 8px;
+    height: 40px;
+    width: 100%;
+    border: none;
+}
+
+/* 🔹 Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #e9f2fb;
+}
+
+/* 🔹 Result boxes */
+.stSuccess {
+    background-color: #d4edda !important;
+}
+
+.stWarning {
+    background-color: #fff3cd !important;
+}
+
+.stError {
+    background-color: #f8d7da !important;
+}
